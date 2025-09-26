@@ -1,0 +1,85 @@
+# VulnScan Service Fingerprinting Database
+# Format: pattern|service_name|version_regex|confidence|cpe
+
+SSH-2.0-OpenSSH|openssh|OpenSSH_([0-9p.]+)|99|cpe:/a:openbsd:openssh
+SSH-2.0-libssh|libssh|libssh_([0-9.]+)|95|cpe:/a:libssh:libssh
+SSH-1.99-Cisco|cisco-ssh|Cisco-([0-9.]+)|98|cpe:/h:cisco:device
+
+220.*FTP|ftp|220 ([^\r\n]+)|85|cpe:/a:unknown:ftp
+220 (vsFTPd|vsftpd|vsFTPd ([0-9.]+)|97|cpe:/a:beasts:vsftpd
+220.*ProFTPD|proftpd|ProFTPD ([0-9.]+)|95|cpe:/a:proftpd:proftpd
+220.*Pure-FTPd|pureftpd|Pure-FTPd ([0-9.]+)|94|cpe:/a:pureftpd:pure-ftpd
+220.*FileZilla|filezilla-server|FileZilla Server ([0-9.]+)|96|cpe:/a:filezilla-project:filezilla_server
+
+HTTP/1\.[01] [0-9]+ |http|Server: ([^\r\n]+)|90|cpe:/a:unknown:http_server
+Server: Apache|apache|Apache/([0-9.]+)|95|cpe:/a:apache:http_server
+Server: nginx|nginx|nginx/([0-9.]+)|95|cpe:/a:nginx:nginx
+Server: Microsoft-IIS|iis|Microsoft-IIS/([0-9.]+)|98|cpe:/a:microsoft:iis
+Server: lighttpd|lighttpd|lighttpd/([0-9.]+)|94|cpe:/a:lighttpd:lighttpd
+
+220.*ESMTP|smtp|220 ([^\r\n]+)|85|cpe:/a:unknown:smtp
+220.*Postfix|postfix|Postfix ([0-9.]+)|95|cpe:/a:postfix:postfix
+220.*Sendmail|sendmail|Sendmail ([0-9.]+)|94|cpe:/a:sendmail:sendmail
+220.*Exim|exim|Exim ([0-9.]+)|94|cpe:/a:exim:exim
+220.*Microsoft ESMTP|exchange|Microsoft ESMTP MAIL Service ([0-9.]+)|96|cpe:/a:microsoft:exchange_server
+
+mysql_native_password|mysql|([0-9.]+)-|88|cpe:/a:mysql:mysql
+PostgreSQL|postgresql|PostgreSQL ([0-9.]+)|90|cpe:/a:postgresql:postgresql
+Microsoft SQL Server|mssql|Microsoft SQL Server ([0-9.]+)|92|cpe:/a:microsoft:sql_server
+
+REDIS [0-9]|redis|REDIS ([0-9.]+)|95|cpe:/a:redis:redis
+MongoDB|mongodb|MongoDB ([0-9.]+)|90|cpe:/a:mongodb:mongodb
+
+X11Forwarding|ssh-x11|X11 ([^\r\n]+)|80|cpe:/a:x11:x11
+
+Domain=|smb|SMB ([0-9.]+)|85|cpe:/a:microsoft:smb
+NetBIOS|netbios|NetBIOS ([^\r\n]+)|82|cpe:/a:microsoft:netbios
+
+RTSP/1.0|rtsp|RTSP/1.0 ([^\r\n]+)|88|cpe:/a:unknown:rtsp
+
+POP3|pop3|POP3 ([^\r\n]+)|85|cpe:/a:unknown:pop3
+IMAP|imap|IMAP4 ([^\r\n]+)|85|cpe:/a:unknown:imap
+
+VNC RFB|vnc|RFB ([0-9.]+)|92|cpe:/a:realvnc:vnc
+
+Nessus|nessus|Nessus ([0-9.]+)|95|cpe:/a:tenable:nessus
+
+Oracle TNS|oracle-tns|Oracle ([^\r\n]+)|90|cpe:/a:oracle:database_server
+
+Java RMI|java-rmi|Java RMI ([^\r\n]+)|85|cpe:/a:oracle:java
+
+Memcached|memcached|memcached ([0-9.]+)|88|cpe:/a:memcached:memcached
+
+ElasticSearch|elasticsearch|elasticsearch ([0-9.]+)|92|cpe:/a:elasticsearch:elasticsearch
+
+Docker|docker|Docker ([0-9.]+)|90|cpe:/a:docker:docker
+
+Kubernetes|kubernetes|Kubernetes ([^\r\n]+)|88|cpe:/a:kubernetes:kubernetes
+
+Apache Kafka|kafka|Kafka ([0-9.]+)|85|cpe:/a:apache:kafka
+
+RabbitMQ|rabbitmq|RabbitMQ ([0-9.]+)|88|cpe:/a:pivotal:rabbitmq
+
+Zookeeper|zookeeper|Zookeeper ([0-9.]+)|85|cpe:/a:apache:zookeeper
+
+Consul|consul|Consul ([0-9.]+)|85|cpe:/a:hashicorp:consul
+
+etcd|etcd|etcd ([0-9.]+)|85|cpe:/a:coreos:etcd
+
+Grafana|grafana|Grafana ([0-9.]+)|88|cpe:/a:grafana:grafana
+
+Prometheus|prometheus|Prometheus ([0-9.]+)|85|cpe:/a:prometheus:prometheus
+
+Jenkins|jenkins|Jenkins ([0-9.]+)|90|cpe:/a:jenkins:jenkins
+
+GitLab|gitlab|GitLab ([^\r\n]+)|88|cpe:/a:gitlab:gitlab
+
+Jira|jira|Jira ([^\r\n]+)|85|cpe:/a:atlassian:jira
+
+Confluence|confluence|Confluence ([^\r\n]+)|85|cpe:/a:atlassian:confluence
+
+SonarQube|sonarqube|SonarQube ([0-9.]+)|85|cpe:/a:sonarqube:sonarqube
+
+Nexus|nexus|Nexus ([0-9.]+)|85|cpe:/a:sonatype:nexus
+
+Artifactory|artifactory|Artifactory ([0-9.]+)|85|cpe:/a:jfrog:artifactory
